@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T23:27:42.052Z",
-  "latest": "2026-12-11",
+  "generatedAt": "2026-12-12T22:08:27.575Z",
+  "latest": "2026-12-12",
   "sources": {
     "hackernews": {
       "name": "Hacker News",
@@ -33,12 +33,27 @@
   "stats": {
     "daysTracked": 44,
     "monthsArchived": 2,
-    "articlesLive": 2559,
-    "articlesArchived": 672,
-    "bytes": 1589678,
+    "articlesLive": 2555,
+    "articlesArchived": 684,
+    "bytes": 1591539,
     "bytesLimit": 26214400
   },
   "days": [
+    {
+      "date": "2026-12-12",
+      "file": "daily/2026-12-12.json",
+      "count": 56,
+      "topScore": 100,
+      "topRank": "S",
+      "bytes": 30968,
+      "sources": {
+        "hackernews": 25,
+        "techcrunch": 10,
+        "theverge": 9,
+        "wired": 10,
+        "arstechnica": 2
+      }
+    },
     {
       "date": "2026-12-11",
       "file": "daily/2026-12-11.json",
@@ -682,30 +697,15 @@
         "wired": 9,
         "techcrunch": 12
       }
-    },
-    {
-      "date": "2026-10-27",
-      "file": "daily/2026-10-27.json",
-      "count": 60,
-      "topScore": 100,
-      "topRank": "S",
-      "bytes": 32627,
-      "sources": {
-        "hackernews": 25,
-        "techcrunch": 11,
-        "theverge": 6,
-        "arstechnica": 8,
-        "wired": 10
-      }
     }
   ],
   "archives": [
     {
       "month": "2026-10",
       "file": "archive/2026-10.json",
-      "days": 26,
-      "count": 312,
-      "bytes": 88157
+      "days": 27,
+      "count": 324,
+      "bytes": 91675
     },
     {
       "month": "2026-09",
