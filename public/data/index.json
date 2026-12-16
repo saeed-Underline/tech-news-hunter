@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:18:50.935Z",
+  "generatedAt": "2026-12-16T17:13:06.453Z",
   "latest": "2026-12-16",
   "sources": {
     "hackernews": {
@@ -35,7 +35,7 @@
     "monthsArchived": 2,
     "articlesLive": 2479,
     "articlesArchived": 732,
-    "bytes": 1562144,
+    "bytes": 1560870,
     "bytesLimit": 26214400
   },
   "days": [
@@ -45,13 +45,12 @@
       "count": 60,
       "topScore": 100,
       "topRank": "S",
-      "bytes": 32768,
+      "bytes": 31828,
       "sources": {
-        "hackernews": 25,
-        "arstechnica": 9,
-        "techcrunch": 12,
+        "hackernews": 35,
+        "arstechnica": 6,
         "theverge": 9,
-        "wired": 5
+        "techcrunch": 10
       }
     },
     {
